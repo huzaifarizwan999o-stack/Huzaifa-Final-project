@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FRAME — Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <div class="nav-left">
+      <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="logo display">FRAME</a>
+      <div class="navlinks mono">
+        <a href="index.html" class="active">Home</a>
+        <a href="men.html" class="">Men</a>
+        <a href="women.html" class="">Women</a>
+        <a href="kids.html" class="">Kids</a>
+        <a href="contact.html" class="">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
+      </button>
+      <button class="icon-btn" id="wishlistNavBtn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7.5-4.6-10-9.2C.4 8 2 4.5 5.4 4c2-.3 3.9.6 5.1 2.2C11.7 4.6 13.6 3.7 15.6 4c3.4.5 5 4 3.4 7.8C16.5 16.4 12 21 12 21z"/></svg>
+        <span class="badge-count" id="wishCount" style="display:none;">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="badge-count" id="cartCount" style="display:none;">0</span>
+      </button>
+      <a href="index.html#signup" class="navcta mono">Join Waitlist</a>
+    </div>
+  </nav>
+  <div class="mobile-menu mono" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="men.html">Men</a>
+    <a href="women.html">Women</a>
+    <a href="kids.html">Kids</a>
+    <a href="contact.html">Contact</a>
+    <a href="index.html#signup">Access</a>
+  </div>
+</header>
+
+<div class="search-panel" id="searchPanel">
+  <div class="search-inner">
+    <input type="text" id="searchInput" placeholder="Search men, women, kids..." aria-label="Search products">
+    <button class="search-close" id="searchClose" aria-label="Close search">×</button>
+    <div class="search-hint mono">Try "coat", "dress", "boy"</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+<section class="hero">
+  <div class="hero-slider">
+    <div class="hero-slide active">
+      <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?fm=jpg&q=80&w=1800&auto=format&fit=crop" alt="Boutique clothing store interior with hanging racks">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1753029226995-74b05a344bb1?fm=jpg&q=80&w=1800&auto=format&fit=crop" alt="Minimalist clothing store interior">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1750603247133-1fd1b4e4aca4?fm=jpg&q=80&w=1800&auto=format&fit=crop" alt="Row of garments hanging on a boutique rack">
+    </div>
+    <div class="hero-slide">
+      <img src="https://images.unsplash.com/photo-1756641964889-5a04b6e0f4f6?fm=jpg&q=80&w=1800&auto=format&fit=crop" alt="Storefront window display with mannequins">
+    </div>
+    <div class="hero-tag mono">FW26 — Live Now</div>
+    <div class="hero-copy">
+      <h1 class="hero-title">Dressed for<br>every day</h1>
+      <div class="hero-side mono">
+        <span>Est. Karachi</span>
+        <p>Men's, women's and kids' essentials — cut in small runs and released together, every season.</p>
+      </div>
+    </div>
+    <div class="hero-dots"></div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track mono">
+    <span>Free shipping over Rs 5,000</span>
+    <span><em>Men · Women · Kids — all live</em></span>
+    <span>Numbered runs of 200</span>
+    <span>Made to order, cut weekly</span>
+    <span>Cash on delivery available</span>
+    <span>Free shipping over Rs 5,000</span>
+    <span><em>Men · Women · Kids — all live</em></span>
+    <span>Numbered runs of 200</span>
+    <span>Made to order, cut weekly</span>
+    <span>Cash on delivery available</span>
+  </div>
+</div>
+
+<section class="trust">
+  <div class="mono"><svg viewBox="0 0 24 24"><path d="M3 12l6 6L21 6"/></svg> Free shipping over Rs 5,000</div>
+  <div class="mono"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg> Secure checkout</div>
+  <div class="mono"><svg viewBox="0 0 24 24"><path d="M21 8a9 9 0 1 1-3.5-7.1"/><path d="M21 3v5h-5"/></svg> 14-day exchanges</div>
+  <div class="mono"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16"/></svg> Cut &amp; packed in Karachi</div>
+</section>
+
+<section class="section reveal">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow mono">001 — Shop By</span>
+        <h2>Three lines,<br>one studio.</h2>
+      </div>
+      <p>Each line is cut and released on its own schedule, sized to what the fabric allows.</p>
+    </div>
+    <div class="cat-tiles">
+      <a href="men.html" class="cat-tile">
+        <img src="https://images.unsplash.com/photo-1620122830785-a18b43585b44?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Men's tailored jacket">
+        <div class="cat-tile-copy">
+          <span class="mono">10 pieces</span>
+          <h3>Men</h3>
+          <span class="arrow">Shop Men →</span>
+        </div>
+      </a>
+      <a href="women.html" class="cat-tile">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Assorted women's clothes on hangers">
+        <div class="cat-tile-copy">
+          <span class="mono">9 pieces</span>
+          <h3>Women</h3>
+          <span class="arrow">Shop Women →</span>
+        </div>
+      </a>
+      <a href="kids.html" class="cat-tile">
+        <img src="https://images.unsplash.com/photo-1622218286192-95f6a20083c7?fm=jpg&q=80&w=900&auto=format&fit=crop" alt="Kids clothes hanging on a rack">
+        <div class="cat-tile-copy">
+          <span class="mono">8 pieces</span>
+          <h3>Kids</h3>
+          <span class="arrow">Shop Kids →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="edit">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow mono">002 — Trending Now</span>
+        <h2>Across the<br>whole store.</h2>
+      </div>
+      <p>A mix from all three lines. Tap any piece to view sizes and add it to your bag.</p>
+    </div>
+    <div class="grid" data-product-grid data-gender="all" data-limit="8" data-wide-first></div>
+  </div>
+</section>
+
+<section class="split reveal" id="manifesto">
+  <div class="split-media">
+    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?fm=jpg&q=80&w=1200&auto=format&fit=crop" alt="Boutique interior with hanging racks">
+  </div>
+  <div class="split-copy">
+    <span class="section-eyebrow mono">003 — Why Numbered Runs</span>
+    <h2 class="display">Slow by design</h2>
+    <p>We cut in small, fixed batches instead of chasing endless restocks. Each run is sized to the fabric we actually have on hand — when it's gone, the pattern goes into the archive.</p>
+    <p>That means less waste, tighter quality control, and a piece that stays legitimately scarce rather than "limited edition" in name only.</p>
+    <div class="split-stats mono">
+      <div><span class="num">200</span><span class="lbl">Max run size</span></div>
+      <div><span class="num">3</span><span class="lbl">Lines — Men, Women, Kids</span></div>
+      <div><span class="num">0</span><span class="lbl">Restocks</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip reveal" id="details">
+  <div>
+    <span class="strip-num mono">01</span>
+    <h4>Fabric first</h4>
+    <p>Sourced in short lengths from regional mills, so a run's size is set by the bolt, not a forecast.</p>
+  </div>
+  <div>
+    <span class="strip-num mono">02</span>
+    <h4>Cut weekly</h4>
+    <p>Patterns are graded and cut in small batches through the season instead of one bulk order.</p>
+  </div>
+  <div>
+    <span class="strip-num mono">03</span>
+    <h4>One studio, three lines</h4>
+    <p>Men's, women's and kids' pieces are designed together so they actually pair off the rack.</p>
+  </div>
+  <div>
+    <span class="strip-num mono">04</span>
+    <h4>Archived, not restocked</h4>
+    <p>Sold-out pieces move to the archive page as a record, not a waitlist for more stock.</p>
+  </div>
+</section>
+
+<section class="section reviews reveal" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow mono">004 — Word From The Edit</span>
+        <h2>What people<br>are saying.</h2>
+      </div>
+      <p>Unedited notes from people who've worn the pieces through a full season.</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>Ordered the overcoat for myself and a jacket for my son from the kids line — both fit true to size.</p>
+        <div class="review-who"><strong>Hamza R.</strong> — Karachi</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>The women's trench is genuinely well cut. Numbered tag on the inside is a nice touch too.</p>
+        <div class="review-who"><strong>Ayesha K.</strong> — Lahore</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>Kids sets held up through an entire term of school runs and washes. Will reorder next size up.</p>
+        <div class="review-who"><strong>Bilal S.</strong> — Islamabad</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section social reveal">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow mono">005 — On The Feed</span>
+        <h2>Shop the<br>archive, live.</h2>
+      </div>
+      <p><a href="#" style="text-decoration:underline;">@frame.studio</a> — tag us to be featured.</p>
+    </div>
+  </div>
+  <div class="social-grid">
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1618886614638-80e3c103d31a?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Men's suit jacket"></div>
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1601762603339-fd61e28b698a?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Women's trench coat"></div>
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1596870230751-ebdfce98ec42?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Kids jacket"></div>
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Women's tracksuit"></div>
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Men's field jacket"></div>
+    <div class="social-tile"><img src="https://images.unsplash.com/photo-1590480598135-3be152c87913?fm=jpg&q=70&w=400&auto=format&fit=crop" alt="Kids floral set"></div>
+  </div>
+</section>
+
+<section class="section reveal" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-eyebrow mono">006 — Questions</span>
+        <h2>Before you<br>order.</h2>
+      </div>
+      <p>Can't find your answer? Reach the studio directly from the footer.</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q">Do you restock sold-out runs?<span class="plus">+</span></button>
+        <div class="faq-a"><p>No. Once a numbered run sells out it moves to the archive as a record. The same pattern may return in a future drop in a different fabric, but never as an identical restock.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does shipping take?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Orders within Pakistan ship in 2–4 working days. Garments made to order as part of a live run may add a few extra days before dispatch.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What's your return policy?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Unworn pieces with tags attached can be exchanged within 14 days of delivery across all three lines. We offer exchanges and store credit rather than automatic refunds.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I know my size?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Check the size guide linked in the footer and on every product card — measurements are listed for men's, women's and kids' fits separately.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="signup reveal" id="signup">
+  <span class="section-eyebrow mono">007 — Access</span>
+  <h2 class="display">Get the<br>next drop first</h2>
+  <p>Join the list for a 24-hour early window before each run opens to everyone else.</p>
+  <form class="signup-form" id="signupForm">
+    <input type="email" id="signupEmail" placeholder="you@email.com" required aria-label="Email address">
+    <button type="submit" class="mono" id="signupBtn">Notify me</button>
+  </form>
+  <div class="signup-note mono" id="signupNote">No spam. One email per drop.</div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-col">
+        <h5 class="mono">FRAME</h5>
+        <p style="max-width:220px; font-size:0.85rem;">Modern essentials for men, women and kids — cut and packed from Karachi.</p>
+      </div>
+      <div class="foot-col">
+        <h5 class="mono">Shop</h5>
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="kids.html">Kids</a>
+        <button data-open-sizeguide>Size Guide</button>
+      </div>
+      <div class="foot-col">
+        <h5 class="mono">Studio</h5>
+        <a href="index.html#manifesto">Manifesto</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="foot-col">
+        <h5 class="mono">Follow</h5>
+        <a href="#">Instagram</a>
+        <a href="#">Threads</a>
+      </div>
+    </div>
+    <div class="foot-bottom mono">
+      <span>© 2026 FRAME STUDIO</span>
+      <div class="foot-pay"><span>VISA</span><span>MASTERCARD</span><span>COD</span></div>
+      <span>All garments made to order</span>
+    </div>
+  </div>
+</footer>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay"></div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3 class="display" style="font-size:1.1rem;">Your Bag</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="cart-subtotal mono"><span>Subtotal</span><span id="cartSubtotal">Rs 0</span></div>
+    <button class="cart-checkout" id="checkoutBtn">Checkout</button>
+  </div>
+</div>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="quickViewModal">
+  <button class="modal-close" id="modalClose">×</button>
+  <div class="modal-grid">
+    <div class="modal-media">
+      <img id="modalImg" src="" alt="">
+      <button class="modal-wish" id="modalWishBtn" aria-label="Add to wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-10-9.2C.4 8 2 4.5 5.4 4c2-.3 3.9.6 5.1 2.2C11.7 4.6 13.6 3.7 15.6 4c3.4.5 5 4 3.4 7.8C16.5 16.4 12 21 12 21z"/></svg>
+      </button>
+    </div>
+    <div class="modal-copy">
+      <span class="mono" id="modalRun"></span>
+      <h2 id="modalName"></h2>
+      <div class="modal-price mono" id="modalPrice"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <span class="size-label mono">Colour</span>
+      <div class="color-row" id="colorRow"></div>
+      <span class="size-label mono">Select size</span>
+      <div class="size-row" id="sizeRow"></div>
+      <button class="size-guide-open" data-open-sizeguide>View size guide</button>
+      <button class="modal-add" id="modalAddBtn">Add to Bag</button>
+      <div class="modal-note mono" id="modalNote"></div>
+    </div>
+  </div>
+</div>
+
+<!-- SIZE GUIDE MODAL -->
+<div class="modal sg-modal" id="sizeGuideModal">
+  <button class="modal-close" id="sgClose">×</button>
+  <div class="modal-copy">
+    <span class="mono" style="color:var(--cobalt); font-size:0.7rem;">Size Guide</span>
+    <h2 style="font-size:1.6rem; margin:10px 0 4px;">Fit Reference</h2>
+    <p style="font-size:0.85rem; color:var(--ink-soft);">Measurements in inches, taken flat.</p>
+    <table class="sg-table">
+      <tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th></tr>
+      <tr><td>S</td><td>38</td><td>27</td><td>17.5</td></tr>
+      <tr><td>M</td><td>40</td><td>28</td><td>18.5</td></tr>
+      <tr><td>L</td><td>42</td><td>29</td><td>19.5</td></tr>
+      <tr><td>XL</td><td>44</td><td>30</td><td>20.5</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- CHECKOUT SLIP MODAL -->
+<div class="modal slip-modal" id="slipModal">
+  <button class="modal-close" id="slipClose">×</button>
+  <div class="modal-copy">
+    <span class="mono" style="color:var(--cobalt); font-size:0.7rem;">Order Slip</span>
+    <h2 style="font-size:1.5rem; margin:10px 0 0;">Thanks — almost done</h2>
+    <div id="slipBody"></div>
+    <div class="slip-actions">
+      <button id="slipPrint">Print Slip</button>
+      <button id="slipDownload">Download Slip</button>
+    </div>
+    <div class="slip-actions">
+      <button class="slip-done" id="slipDone">Place Order</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><span class="dot"></span><span id="toastMsg">Added to bag</span></div>
+
+<!-- BACK TO TOP -->
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
